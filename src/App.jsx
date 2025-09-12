@@ -1,7 +1,9 @@
 import { useState } from "react";
 import "./App.css";
 
-const CORRECT_PASSWORD = "2980";
+const RED_PASSWORD = "1784";
+const Blue_PASSWORD = "3624";
+const GREEN_PASSWORD = "5783";
 
 function App() {
   const [password, setPassword] = useState("");
@@ -10,7 +12,7 @@ function App() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (password === CORRECT_PASSWORD) {
+    if (password === RED_PASSWORD || password === Blue_PASSWORD || password === GREEN_PASSWORD) {
       setAuthenticated(true);
       setError("");
     } else {
