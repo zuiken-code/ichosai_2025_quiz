@@ -55,7 +55,7 @@ function App() {
           </button>
         </div>
       )}
-      <div className="footer">©2025 TransRail Systems</div>
+      <div className="footer">©2025 R-tech-club</div>
     </div>
   );
 }
