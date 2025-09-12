@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/ichosai_2025_quiz/static/css/main.f30ded80.css",
-    "main.js": "/ichosai_2025_quiz/static/js/main.574639cf.js",
+    "main.js": "/ichosai_2025_quiz/static/js/main.c79f4375.js",
     "index.html": "/ichosai_2025_quiz/index.html",
     "main.f30ded80.css.map": "/ichosai_2025_quiz/static/css/main.f30ded80.css.map",
-    "main.574639cf.js.map": "/ichosai_2025_quiz/static/js/main.574639cf.js.map"
+    "main.c79f4375.js.map": "/ichosai_2025_quiz/static/js/main.c79f4375.js.map"
   },
   "entrypoints": [
     "static/css/main.f30ded80.css",
-    "static/js/main.574639cf.js"
+    "static/js/main.c79f4375.js"
   ]
 }
